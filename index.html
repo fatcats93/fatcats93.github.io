@@ -20,7 +20,7 @@ body {
 /* Navigation bar */
 nav {
     background: #ffccdd;
-    padding: 40px;
+    padding: 18px;
     position: relative;
     z-index: 5;
 }
@@ -30,53 +30,53 @@ nav a {
     color: #333;
     font-weight: bold;
     margin: 0 40px;
-    font-size: clamp(28px, 3vw, 45px);
+    font-size: clamp(24px, 3vw, 35px);
 }
 
-/* Background title */
+/* Smaller and higher background title */
 .background-title {
     position: absolute;
-    top: 220px;
+    top: 75px;
     left: 0;
     width: 100%;
-    font-size: clamp(80px, 12vw, 180px);
-    letter-spacing: 25px;
+    font-size: clamp(45px, 8vw, 115px);
+    letter-spacing: 15px;
     font-family: 'Brush Script MT', cursive;
     color: rgba(255, 255, 255, 0.35);
-    z-index: 0;
+    z-index: 1;
     pointer-events: none;
 }
 
-/* Logo */
+/* Smaller logo overlapping the background title */
 header {
     position: relative;
     z-index: 3;
-    margin-top: 20px;
+    margin-top: -25px;
 }
 
 header img {
-    width: 100%;
-    max-width: 1800px;
+    width: 90%;
+    max-width: 1100px;
     height: auto;
     display: block;
     margin: 0 auto;
 }
 
-/* Amazon purchase section */
+/* Amazon purchase section moved higher */
 .purchase-section {
     position: relative;
     z-index: 5;
-    margin: -120px auto 50px auto;
-    padding: 20px;
+    margin: clamp(-150px, -10vw, -40px) auto 20px auto;
+    padding: 5px 15px;
     text-align: center;
 }
 
 .purchase-section h2 {
     font-family: 'Brush Script MT', cursive;
-    font-size: clamp(35px, 5vw, 65px);
+    font-size: clamp(28px, 4vw, 50px);
     color: white;
     text-shadow: 2px 2px 4px #cc3385;
-    margin: 0 0 25px 0;
+    margin: 0 0 12px 0;
 }
 
 .purchase-section a {
@@ -102,8 +102,8 @@ header img {
 .about {
     width: 90%;
     max-width: 1400px;
-    margin: 40px auto 50px auto;
-    padding: 50px;
+    margin: 20px auto 30px auto;
+    padding: 35px;
     background: #fff;
     border-radius: 25px;
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
@@ -113,22 +113,22 @@ header img {
 }
 
 .about h2 {
-    font-size: clamp(50px, 6vw, 90px);
+    font-size: clamp(40px, 5vw, 65px);
     font-family: 'Brush Script MT', cursive;
-    margin: 0 0 20px 0;
+    margin: 0 0 15px 0;
 }
 
 .about p {
     font-size: clamp(22px, 3vw, 38px);
-    line-height: 1.8;
+    line-height: 1.6;
     max-width: 1200px;
     margin: 0 auto;
 }
 
 /* Footer */
 footer {
-    margin-top: 50px;
-    padding: 30px;
+    margin-top: 25px;
+    padding: 20px;
     background: #ffccdd;
     color: #333;
     font-size: 22px;
@@ -139,7 +139,7 @@ footer {
 /* Mobile layout */
 @media (max-width: 768px) {
     nav {
-        padding: 25px 10px;
+        padding: 15px 10px;
     }
 
     nav a {
@@ -148,17 +148,27 @@ footer {
     }
 
     .background-title {
-        top: 180px;
-        letter-spacing: 15px;
-        font-size: clamp(60px, 14vw, 120px);
+        top: 65px;
+        letter-spacing: 8px;
+        font-size: clamp(35px, 9vw, 70px);
+    }
+
+    header {
+        margin-top: -15px;
+    }
+
+    header img {
+        width: 100%;
     }
 
     .purchase-section {
-        margin: -80px auto 40px auto;
+        margin: -8vw auto 15px auto;
+        padding: 5px 10px;
     }
 
     .purchase-section h2 {
-        font-size: 38px;
+        font-size: 30px;
+        margin-bottom: 10px;
     }
 
     .purchase-section img {
@@ -167,8 +177,8 @@ footer {
 
     .about {
         width: 92%;
-        padding: 30px 20px;
-        margin: 30px auto 40px auto;
+        padding: 25px 20px;
+        margin: 15px auto 25px auto;
     }
 
     .about p {
