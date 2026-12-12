@@ -8,6 +8,11 @@
 <title>Penelope + Porky</title>
 
 <style>
+
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     margin: 0;
     font-family: Arial, sans-serif;
@@ -33,7 +38,11 @@ nav a {
     font-size: clamp(24px, 3vw, 35px);
 }
 
-/* Smaller and higher background title */
+nav a:hover {
+    color: #cc3385;
+}
+
+/* Background title */
 .background-title {
     position: absolute;
     top: 75px;
@@ -47,7 +56,7 @@ nav a {
     pointer-events: none;
 }
 
-/* Smaller logo overlapping the background title */
+/* Website logo */
 header {
     position: relative;
     z-index: 3;
@@ -62,7 +71,7 @@ header img {
     margin: 0 auto;
 }
 
-/* Amazon purchase section moved higher */
+/* Amazon purchase section */
 .purchase-section {
     position: relative;
     z-index: 5;
@@ -95,6 +104,58 @@ header img {
 }
 
 .purchase-section img:hover {
+    transform: scale(1.05);
+}
+
+/* Comic preview section */
+.comic-preview {
+    position: relative;
+    z-index: 4;
+    width: 90%;
+    max-width: 800px;
+    margin: 40px auto;
+    scroll-margin-top: 25px;
+}
+
+.comic-preview h2 {
+    font-family: 'Brush Script MT', cursive;
+    font-size: clamp(45px, 7vw, 80px);
+    color: white;
+    text-shadow: 2px 2px 4px #cc3385;
+    margin: 0 0 10px;
+}
+
+.comic-preview p {
+    color: white;
+    font-size: clamp(18px, 2.5vw, 28px);
+    margin: 0 0 30px;
+}
+
+.comic-preview img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 auto 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Purchase button below preview */
+.purchase-button {
+    display: inline-block;
+    background: #ffccdd;
+    color: #333;
+    font-weight: bold;
+    font-size: clamp(20px, 3vw, 28px);
+    text-decoration: none;
+    padding: 18px 30px;
+    border-radius: 25px;
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease;
+}
+
+.purchase-button:hover {
+    background: white;
     transform: scale(1.05);
 }
 
@@ -175,6 +236,20 @@ footer {
         max-width: 260px;
     }
 
+    .comic-preview {
+        width: 94%;
+        margin: 30px auto;
+    }
+
+    .comic-preview img {
+        margin-bottom: 18px;
+        border-radius: 8px;
+    }
+
+    .purchase-button {
+        padding: 15px 20px;
+    }
+
     .about {
         width: 92%;
         padding: 25px 20px;
@@ -189,6 +264,7 @@ footer {
         font-size: 18px;
     }
 }
+
 </style>
 </head>
 
@@ -197,6 +273,7 @@ footer {
 <!-- Navigation -->
 <nav>
     <a href="index.html">Homepage</a>
+    <a href="#preview">Preview</a>
     <a href="contact.html">Contact</a>
 </nav>
 
@@ -225,17 +302,48 @@ footer {
 
 </div>
 
+<!-- Comic preview -->
+<section class="comic-preview" id="preview">
+
+    <h2>Sneak Peek!</h2>
+
+    <p>Enjoy the first four pages of Penelope and Porky!</p>
+
+    <img src="ONEPAGE.jpeg"
+         alt="Penelope and Porky - Page 1"
+         loading="lazy">
+
+    <img src="TWOPAGE.jpeg"
+         alt="Penelope and Porky - Page 2"
+         loading="lazy">
+
+    <img src="THREEPAGE.jpeg"
+         alt="Penelope and Porky - Page 3"
+         loading="lazy">
+
+    <img src="FOURPAGE.jpeg"
+         alt="Penelope and Porky - Page 4"
+         loading="lazy">
+
+    <a class="purchase-button"
+       href="https://a.co/d/0et2cUwm"
+       target="_blank"
+       rel="noopener noreferrer">
+        Want to read more? Get your copy on Amazon!
+    </a>
+
+</section>
+
 <!-- About box -->
 <section class="about">
     <h2>ABOUT:</h2>
 
     <p>
-        Welcome to the official Penelope and Porky website!
-        I created this comic during my freshman year of high
-        school and decided to share it with the world.
-        Follow the adventures of Penelope and her unicorn
-        friend Porky, and contact me with questions,
-        comments, or feedback. Have fun!
+         Penelope and Porky is a comic I made during 
+        my freshman year and sophmore year of high school. 
+        My junior year I decided to share it with the world.
+        Follow the adventures of Snobby Penelope and her sarcasitc 
+        unicorn friend Porky, 
     </p>
 </section>
 
