@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Penelope + Porky | Preview</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #ff66b2;
+    color: #000;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+/* Navigation bar */
+nav {
+    background: #ffccdd;
+    padding: 18px;
+    position: relative;
+    z-index: 5;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    margin: 0 40px;
+    font-size: clamp(24px, 3vw, 35px);
+}
+
+nav a:hover {
+    color: #cc3385;
+}
+
+/* Preview title */
+.preview-title {
+    font-family: 'Brush Script MT', cursive;
+    font-size: clamp(45px, 7vw, 90px);
+    color: white;
+    text-shadow: 2px 2px 4px #cc3385;
+    margin: 30px 15px 10px;
+}
+
+/* Preview description */
+.preview-description {
+    color: white;
+    font-size: clamp(18px, 2.5vw, 28px);
+    margin: 0 15px 30px;
+}
+
+/* Comic pages */
+.comic-preview {
+    width: 90%;
+    max-width: 800px;
+    margin: 0 auto 40px;
+}
+
+.comic-preview img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 auto 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Amazon purchase button */
+.purchase-button {
+    display: inline-block;
+    background: #ffccdd;
+    color: #333;
+    font-size: clamp(20px, 3vw, 28px);
+    font-weight: bold;
+    text-decoration: none;
+    padding: 18px 30px;
+    margin: 0 15px 20px;
+    border-radius: 25px;
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease;
+}
+
+.purchase-button:hover {
+    transform: scale(1.05);
+    background: #fff;
+}
+
+/* Footer */
+footer {
+    margin-top: 25px;
+    padding: 20px;
+    background: #ffccdd;
+    color: #333;
+    font-size: 22px;
+}
+
+/* Mobile layout */
+@media (max-width: 768px) {
+    nav {
+        padding: 15px 10px;
+    }
+
+    nav a {
+        margin: 0 12px;
+        font-size: clamp(20px, 4vw, 28px);
+    }
+
+    .preview-title {
+        margin-top: 20px;
+    }
+
+    .comic-preview {
+        width: 94%;
+    }
+
+    .comic-preview img {
+        margin-bottom: 18px;
+        border-radius: 8px;
+    }
+
+    footer {
+        font-size: 18px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+<nav>
+    <a href="index.html">Homepage</a>
+    <a href="preview.html">Preview</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<!-- Preview heading -->
+<h1 class="preview-title">Sneak Peek!</h1>
+
+<p class="preview-description">
+    Enjoy the first four pages of Penelope and Porky!
+</p>
+
+<!-- Comic pages in reading order -->
+<section class="comic-preview">
+
+    <img src="ONEPAGE.jpeg" alt="Penelope and Porky - Page 1">
+
+    <img src="TWOPAGE.jpeg" alt="Penelope and Porky - Page 2">
+
+    <img src="THREEPAGE.jpeg" alt="Penelope and Porky - Page 3">
+
+    <img src="FOURPAGE.jpeg" alt="Penelope and Porky - Page 4">
+
+</section>
+
+<!-- Purchase link -->
+<a class="purchase-button"
+   href="https://a.co/d/0et2cUwm"
+   target="_blank"
+   rel="noopener noreferrer">
+    Enjoying the comic? Get your copy on Amazon!
+</a>
+
+<!-- Footer -->
+<footer>
+    © 2025 Penelope + Porky. All Rights Reserved.
+</footer>
+
+</body>
+</html>
